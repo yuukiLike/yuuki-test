@@ -46,6 +46,8 @@
 
 ## 其他测试与提示词（`prompts/`）
 
+独立运行一个用例时，输入 `$prompt-test subway-cutaway`。将 `subway-cutaway` 换成 `prompts/` 下的其他提示词名称即可，每次生成使用新的会话和工作目录。[技能用法](./skills/prompt-test/SKILL.md)
+
 | 提示词文件 | 主题与测试内容 | 对应产物 |
 | --- | --- | --- |
 | [`prompts/melon-jellyy.txt`](./prompts/melon-jellyy.txt) | **Melon Jelly**：原生 WebGPU + WGSL 3D 软体物理西瓜果冻交互模拟（XPBD 体积保持、折射/吸收渲染） | [`melon-jellyy.html`](./melon-jellyy.html) |
